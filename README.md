@@ -1,4 +1,4 @@
-<p align="center">
+<!-- <p align="center">
   <a href="/">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bagisto/temp-media/0b0984778fae92633f57e625c5494ead1fe320c3/dark-logo-P5H7MBtx.svg">
@@ -53,7 +53,7 @@
 
 <a href="https://www.youtube.com/watch?v=OHbte7hdxYU">
     <img class="flag-img" src="https://raw.githubusercontent.com/bagisto/temp-media/master/bagisto-featured.png" alt="Chinese" width="100%">
-</a>
+</a> -->
 
 # Introduction
 
